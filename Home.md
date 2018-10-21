@@ -1,7 +1,7 @@
 # Welcome to the **KingmakerCharacterEditor** wiki!
 
 See the [Release Pages](https://github.com/ericfitzgerald/KingmakerCharacterEditor/releases)
-![Releases](https://i.imgur.com/KVwHhE4.png)
+![Releases](https://i.imgur.com/sPPVILl.png)
 
 If you want changes to master you will need to "Build" it yourself.
 
