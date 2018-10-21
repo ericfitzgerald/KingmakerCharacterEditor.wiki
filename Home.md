@@ -1,7 +1,7 @@
-Welcome to the KingmakerCharacterEditor wiki!
+## # Welcome to the **KingmakerCharacterEditor** wiki!
 
 
-Windows instructions for building for Newb's
+# Windows instructions for building for Newb's
 
 `Yes, you have to compile it yourself.
 Download the newest code via clone/download zip. Unzip.
