@@ -19,4 +19,4 @@ When the installation is finished, type npm run build to start the editor.
 
 Whenever you want to run it again afterwards, you don't have to install again, but you still have to access it via console, maneuvering to the right location, type npm run build. `
 
-
+[#23 thanks MischaZe](https://github.com/ericfitzgerald/KingmakerCharacterEditor/issues/23)
