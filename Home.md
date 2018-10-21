@@ -9,7 +9,7 @@ If you want changes to master you will need to "Build" it yourself.
 
 `Yes, you have to compile it yourself.
 Download the newest code via clone/download zip. Unzip.
-
+![download master](https://i.imgur.com/n0oAuWu.png)
 Download nodejs from https://nodejs.org/en/ and install it.
 Run nodejs command prompt as administrator (!). Don't use the node.exe in the program folder. Instead, type cmd in your start menu/start screen (depending on win version), then it should pop up. right click, run as admin.
 
@@ -27,4 +27,5 @@ Whenever you want to run it again afterwards, you don't have to install again, b
 
 [#23 thanks MischaZe](https://github.com/ericfitzgerald/KingmakerCharacterEditor/issues/23)
 
-## 
+## Build Instructions for Mac (by Others)
+## Build Instructions for Linux (by Others)
